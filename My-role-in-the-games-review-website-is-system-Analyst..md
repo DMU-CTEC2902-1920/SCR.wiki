@@ -1,2 +1,5 @@
 ### Main Role
 My role in the group is as the system analyst, making me responsible for analysing, modelling, designing systems and the assignment of issues for developers to complete. I will not have as much coding to do than the developers but I will need to be aware of what they are doing and how it all works. I will have to make sure that what the developers create match the test plan that I will make for the system, though I will be taking their suggestions as we are a group and each member can have very good suggestions especially if they're working with the code itself. 
+
+### Other considerations
+I will be creating diagrams to support the understanding of the system such as with class diagrams, use case diagrams, Entity Relationship diagrams and others that will be updated as the system forms. Alongside this I will be creating storyboards/screen design concepts for the developers to produce in the code itself.
