@@ -1,5 +1,3 @@
-# My role in the games review website is system developer. 
-
 ## Main Role
 Specifically, I will be responsible for looking after the users in the Games review system. These are the accounts of the games developers and those who wish to leave reviews on games. Some accounts will be moderator accounts which will be able to "delete user comments and block users who post too many out-of-order or offensive
 comments", this I will need to make sure I take into consideration when creating my section of the proposed system.
