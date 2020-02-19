@@ -1,0 +1,3 @@
+I am going to be responsible for developing and testing a part of the program which deals with the displaying and storing of the games within the website/games review system , this will primarily be interface design but I will also be responsible for creating a database to store the information about all the games related to the site. This is going to store information about the games like the average star rating and other information such as the developer of the specific game ect.
+
+As a developer its important I only develop what the analyst role has given to the team ensuring that I don’t go off track and develop unnecessary things  , or potentially things which are not in the requirements.
